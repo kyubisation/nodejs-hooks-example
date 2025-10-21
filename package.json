@@ -1,0 +1,13 @@
+{
+  "name": "nodejs-hooks-example",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "node --import ./register-hook.js example.js"
+  },
+  "devDependencies": {
+    "@types/node": "^24.9.1"
+  },
+  "author": "Lukas Spirig",
+  "license": "Apache-2.0"
+}
